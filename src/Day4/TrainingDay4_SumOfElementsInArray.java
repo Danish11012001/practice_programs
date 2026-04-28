@@ -1,0 +1,19 @@
+package Day4;//Sum of elements in array
+import java.util.Scanner;
+public class TrainingDay4_SumOfElementsInArray {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        for(int i=0;i<n;i++)
+        {
+            arr[i] = sc.nextInt();
+        }
+        int sum = 0;
+        for (int a : arr)
+        {
+            sum = sum + a;
+        }
+        System.out.println("The sum of elements in array is :"+sum);
+    }
+}
